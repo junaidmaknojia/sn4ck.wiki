@@ -15,7 +15,7 @@ Minimum Viable Product Feature List
 - Code snippets to highlight the best code
 
 ## 3. Live chat
-- Users can post to message board
+- Users can post to a message board
 - User can edit owned message
 - User can delete owned message
 - User read live feed on message board
@@ -35,8 +35,8 @@ Minimum Viable Product Feature List
 - Users can add multiple users to DM
 - All users in multi-DM share a live chat
 
-## 7. _Bonus - Search Messages_
-- Users are able to search messages within a given live chat
+## 7. _Bonus - Enriched Text
+- Users are able to change font and layout of messages via a provided menu
 
 ## 8. _Bonus - Notifications
 - Users are notified if a live chat they belong to is updated
@@ -45,5 +45,5 @@ Minimum Viable Product Feature List
 ## 9. _Bonus - Emojis
 - Users are able to post emojis from a bank of existing emojis as reaction or as part of message content
 
-## 10. _Bonus - Enriched Text
-- Users are able to change font and layout of messages via a provided menu
+## 10. _Bonus - Search Messages_
+- Users are able to search messages within a given live chat
