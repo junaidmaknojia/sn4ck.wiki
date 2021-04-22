@@ -30,40 +30,39 @@
       * Past messages are organized by date
       * Each post has a time stamp
       * I can't see messages past 5 days
-* As a user, I want to add/edit/delete a comment in the board
-   * When I'm in the text field
-      * It has text field +++++
-      ________________________________________________ STOPPED HERE ____________________
-* As a user, I want to be able to see all the recent or popular songs from the users I'm following on my home page.
-   * When I'm on my home page
-      * There is a nav bar
-      * The top left section of the body has popular and recent songs of my followers
-      * The top right section of the body has icons of my followers linking to their home page
-      * The middle body section has trending songs
+* As a user, I want to add/edit a comment in the board
+   * When I want to add a comment
+      * I can type in the text box and add emojis to the text content and click submit/enter
+   * When I want to edit a comment
+      * I can hover over my comment and have the option to edit
+      * Clicking edit, an edit form pops up where the preexisting content is loaded
+      * After submitting edit, the comment has a subtle edited tag
 
-## Song Progress Bar
-* As a logged in/out user, I want to be able to play a song on the site
-   * When I click the song's icon, it will add itself to the progress bar and play it
-   * When I click the pause/play button on the progress bar, the song will do so accordingly
-      * The progress bar will have the song icon, title, artist, and album
-   * When I move to another page of the application, the progress bar should remain on the bottom of the screen
-      * The progress bar will continue to play the song when going between sites
+## Channels
+A channel is a version of a live chat
+* As a user, I want to create a channel
+   * When I click the "Add Channel" button under all my channels in the side bar
+      * I see a form where I can add a name and users to the channel
+* As a user, I want to join a channel
+   * When I click the plus button next to the sidebar channel label
+      * I see a list of channels I can join by clicking on the join button next to the name
+* As a user, I want to add users to an existing channel
+   * When I click on the + button next to the channel title
+      * I can add existing users to the channel from a list of users
+* As a user, I want to view all the users that are in the channel
+   * When I click on the people icon next to the channel title
+      * I open a modal with a list of all the users in the channel
 
-## Comments
-* As a logged in user, I want to be able to view comments on another user's songs.
-   * When I click the comments button on the user's story to open up the comments side pane
-* As a logged in user, I want to be able to add/edit/delete my comment on another user's song.
-   * When I am viewing a user's song
-      * The comments and the option to add/edit/delete my comment shows up on the side pane
+## DM (Direct Message)
+Has the same messaging features as live chat
+* As a user, I want to create a DM with another user(s)
+   * When I click on the plus button next to Direct Messages in the sidebar
+      * I can create a 1-1 or group message by adding users from a list
+      * The name of the message thread is the other user's name or collection of names
+* As a user, I can not add more users once the chat is created
 
-## Follows & Feed
-* As a logged in user, I want to be able to see all the users I'm following as icons in a section on my homepage.
-* As a logged in user, I want to be able to view a user's followers
-   * By clicking on the <followers> button on the user's home page
-
-## Likes 
-* As a logged in user, I want to be able to toggle like/unlike other users' songs
-* As a logged in user, I want to be able to toggle like/unlike other users' comments
+## Teams or Multi-person DMs
+Multi-person DMs follows DM's features for DMs with 2+ participants
 
 # Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
